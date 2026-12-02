@@ -1,0 +1,16 @@
+services:
+  api:
+    build: .
+    image: langpilot:latest
+    container_name: langpilot
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    environment:
+      # 容器内必须监听 0.0.0.0，否则宿主机访问不到
+      APP_HOST: 0.0.0.0
+    volumes:
+      # 索引和文档挂出来，重建容器不丢数据
+      - ./data:/app/data
+    restart: unless-stopped

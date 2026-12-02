@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# 环境变量与密钥（绝对不要提交）
+.env
+.env.local
+
+# 运行产物
+data/index.json
+data/.trash/
+data/*.sqlite
+data/*.sqlite-wal
+data/*.sqlite-shm
+data/models/
+.pytest_cache/
+.ruff_cache/
+*.log
+
+# 编辑器
+.vscode/
+.idea/
+.DS_Store

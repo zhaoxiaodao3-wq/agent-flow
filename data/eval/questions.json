@@ -1,0 +1,43 @@
+{
+  "_说明": "检索评测集：每条问题标注“应该命中哪些文档”。expect 可以写多个，命中任意一个即算命中。",
+  "questions": [
+    {"q": "checkpointer 是干什么的", "expect": ["langgraph-basics.md"], "type": "术语"},
+    {"q": "LangGraph 里的 State 是什么", "expect": ["langgraph-basics.md"], "type": "术语"},
+    {"q": "条件边根据什么决定下一步走哪", "expect": ["langgraph-basics.md"], "type": "口语"},
+    {"q": "编译图的时候怎么开启断点续跑", "expect": ["langgraph-basics.md"], "type": "口语"},
+
+    {"q": "工具描述写得含糊会有什么后果", "expect": ["agent-tools.md"], "type": "口语"},
+    {"q": "ReAct 循环的完整步骤", "expect": ["agent-tools.md"], "type": "术语"},
+    {"q": "工具执行报错应该抛异常还是返回文字", "expect": ["agent-tools.md"], "type": "细节"},
+    {"q": "模型能自己执行工具里的代码吗", "expect": ["agent-tools.md"], "type": "概念"},
+
+    {"q": "RAG 的五个环节分别是什么", "expect": ["rag-notes.md"], "type": "术语"},
+    {"q": "RAG 回答不准应该先排查哪一步", "expect": ["rag-notes.md"], "type": "口语"},
+    {"q": "检索没有召回可能是什么原因", "expect": ["rag-notes.md", "chunking-strategy.md"], "type": "排查"},
+
+    {"q": "提示词模板应该包含哪几个部分", "expect": ["prompt-engineering.md"], "type": "术语"},
+    {"q": "prompt 怎么迭代才靠谱", "expect": ["prompt-engineering.md"], "type": "方法"},
+    {"q": "为什么提示词里要禁止模型瞎猜", "expect": ["prompt-engineering.md"], "type": "原理"},
+
+    {"q": "Recall@K 衡量的是什么", "expect": ["evaluation.md", "rag-notes.md"], "type": "术语"},
+    {"q": "没有评测集会有什么问题", "expect": ["evaluation.md"], "type": "方法"},
+    {"q": "用大模型给大模型打分要注意什么", "expect": ["evaluation.md"], "type": "细节"},
+
+    {"q": "pgvector 和 Qdrant 该怎么选", "expect": ["vector-db.md"], "type": "选型"},
+    {"q": "换了 embedding 模型需要重建索引吗", "expect": ["vector-db.md"], "type": "坑"},
+    {"q": "HNSW 的 M 参数调大有什么影响", "expect": ["vector-db.md"], "type": "细节"},
+
+    {"q": "chunk_size 设成多少比较合适", "expect": ["chunking-strategy.md"], "type": "参数"},
+    {"q": "什么是父子块检索", "expect": ["chunking-strategy.md"], "type": "术语"},
+    {"q": "切分太碎会有什么表现", "expect": ["chunking-strategy.md"], "type": "排查"},
+
+    {"q": "怎么降低 token 成本", "expect": ["deployment-cost.md"], "type": "优化"},
+    {"q": "首字延迟为什么重要", "expect": ["deployment-cost.md"], "type": "原理"},
+
+    {"q": "什么是间接提示词注入", "expect": ["security-guard.md"], "type": "安全"},
+    {"q": "多租户系统怎么防止越权查别人数据", "expect": ["security-guard.md"], "type": "安全"},
+
+    {"q": "什么时候不应该用多 Agent", "expect": ["agent-design.md"], "type": "选型"},
+    {"q": "工具数量为什么不能太多", "expect": ["agent-design.md"], "type": "经验"}
+  ]
+}
